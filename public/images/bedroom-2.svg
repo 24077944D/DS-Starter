@@ -1,0 +1,35 @@
+<svg xmlns="http://w3.org" viewBox="0 0 800 500" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" style={{ display: 'block' }}>
+  <rect width="800" height="380" fill="#F5F2EB" />
+  <rect y="380" width="800" height="120" fill="#D2C2AE" />
+  <line x1="0" y1="380" x2="800" y2="380" stroke="#B8A690" strokeWidth="3" />
+  <rect x="40" y="50" width="160" height="260" fill="#E3F2FD" stroke="#8D7B68" strokeWidth="8" />
+  <line x1="120" y1="50" x2="120" y2="310" stroke="#8D7B68" strokeWidth="6" />
+  <line x1="40" y1="180" x2="200" y2="180" stroke="#8D7B68" strokeWidth="6" />
+  <rect x="25" y="40" width="35" height="340" rx="4" fill="#C8B6A6" />
+  <rect x="180" y="40" width="35" height="340" rx="4" fill="#C8B6A6" />
+  <rect x="330" y="70" width="140" height="90" fill="#FFFFFF" stroke="#5C4D3C" strokeWidth="6" />
+  <circle cx="375" cy="105" r="14" fill="#E07A5F" />
+  <path d="M340 150 L385 115 L420 140 L445 120 L460 150 Z" fill="#81B29A" />
+  <rect x="190" y="310" width="70" height="75" rx="4" fill="#8D6E63" />
+  <rect x="198" y="320" width="54" height="22" rx="2" fill="#795548" />
+  <rect x="198" y="350" width="54" height="22" rx="2" fill="#795548" />
+  <rect x="221" y="285" width="8" height="25" fill="#4E342E" />
+  <polygon points="205,285 245,285 237,255 213,255" fill="#F4A261" />
+  <rect x="540" y="310" width="70" height="75" rx="4" fill="#8D6E63" />
+  <rect x="548" y="320" width="54" height="22" rx="2" fill="#795548" />
+  <rect x="548" y="350" width="54" height="22" rx="2" fill="#795548" />
+  <rect x="571" y="285" width="8" height="25" fill="#4E342E" />
+  <polygon points="555,285 595,285 587,255 563,255" fill="#F4A261" />
+  <rect x="275" y="190" width="250" height="140" rx="12" fill="#6D4C41" />
+  <rect x="287" y="202" width="226" height="115" rx="8" fill="#8D6E63" />
+  <rect x="295" y="255" width="98" height="45" rx="12" fill="#FFFFFF" stroke="#E0E0E0" strokeWidth="2" />
+  <rect x="407" y="255" width="98" height="45" rx="12" fill="#FFFFFF" stroke="#E0E0E0" strokeWidth="2" />
+  <rect x="310" y="270" width="75" height="32" rx="8" fill="#F5F5F5" stroke="#E0E0E0" strokeWidth="2" />
+  <rect x="415" y="270" width="75" height="32" rx="8" fill="#F5F5F5" stroke="#E0E0E0" strokeWidth="2" />
+  <rect x="270" y="295" width="260" height="95" rx="8" fill="#FFFFFF" stroke="#DCDCDC" strokeWidth="2" />
+  <path d="M270 325 Q400 335 530 325 L530 390 Q400 395 270 390 Z" fill="#F8F9FA" stroke="#E0E0E0" strokeWidth="2" />
+  <rect x="270" y="355" width="260" height="35" rx="4" fill="#A3B18A" />
+  <rect x="265" y="388" width="270" height="14" rx="3" fill="#5D4037" />
+  <rect x="280" y="402" width="14" height="18" fill="#4E342E" />
+  <rect x="506" y="402" width="14" height="18" fill="#4E342E" />
+</svg>

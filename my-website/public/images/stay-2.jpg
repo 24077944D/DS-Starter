@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="s2sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF9A56"/>
+      <stop offset="50%" stop-color="#FFD4A8"/>
+      <stop offset="100%" stop-color="#FFF0E0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#s2sky)"/>
+  <!-- Sunset -->
+  <circle cx="200" cy="150" r="50" fill="#FF6B35" opacity="0.8"/>
+  <!-- Ocean -->
+  <rect x="0" y="200" width="400" height="200" fill="#4A90D9" opacity="0.6"/>
+  <!-- Beach -->
+  <rect x="0" y="280" width="400" height="120" fill="#F5DEB3"/>
+  <!-- Beach house -->
+  <rect x="120" y="220" width="120" height="80" fill="#FFFFFF" rx="2"/>
+  <polygon points="110,220 180,180 250,220" fill="#FF6B35"/>
+  <rect x="150" y="240" width="25" height="35" fill="#87CEEB" opacity="0.7"/>
+  <rect x="195" y="240" width="25" height="35" fill="#87CEEB" opacity="0.7"/>
+  <!-- Palm -->
+  <rect x="300" y="200" width="5" height="100" fill="#8B6914"/>
+  <ellipse cx="302" cy="195" rx="30" ry="18" fill="#228B22" transform="rotate(-10 302 195)"/>
+</svg>

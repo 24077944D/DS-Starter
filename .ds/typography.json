@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "$comment": "학생 승인 글자 계획의 선택. 원시값은 Figma 원본에서 재검증함. AI 직접 수정 금지.",
+  "typography_hash": "042c4eed0da32e531bc821e32a1ae6e0ecbea15505c9fe8fca66335067ac2ea8",
+  "base_hash": "0bbe81e2de29142dbda4ea833da4fd3e452fc54203abd0f1c05b2b1e36273fac",
+  "plan_hash": "977686c869a8d3463d4719fcd63d9fc0138d297799cbd6fde3ce67e68725a67c",
+  "revision": 6,
+  "source_url": "https://www.figma.com/design/QG0juLXifhxoAwyjRksjNZ/Airbnb-UI-Kit--Community-?node-id=245-3517&m=dev",
+  "selections": [
+    {
+      "token": "--font-sans",
+      "style": "Body Copy/14pt Regular",
+      "field": "family",
+      "raw": "SF Pro",
+      "confirmation": "-",
+      "reason": "대표 글꼴. 시스템 폴백 유지"
+    },
+    {
+      "token": "--text-body-2",
+      "style": "Body Copy/12pt Regular",
+      "field": "size",
+      "raw": "12",
+      "confirmation": "-",
+      "reason": "12pt → body-2 매핑"
+    },
+    {
+      "token": "--text-body-1",
+      "style": "Body Copy/14pt Regular",
+      "field": "size",
+      "raw": "14",
+      "confirmation": "-",
+      "reason": "14pt → body-1 매핑"
+    },
+    {
+      "token": "--text-title",
+      "style": "Header/22pt Regular",
+      "field": "size",
+      "raw": "22",
+      "confirmation": "-",
+      "reason": "22pt → title 매핑"
+    },
+    {
+      "token": "--font-weight-medium",
+      "style": "Header/22pt Semibold",
+      "field": "weight",
+      "raw": "590",
+      "confirmation": "-",
+      "reason": "Figma Semibold = 590. title에서 사용"
+    },
+    {
+      "token": "--leading-normal",
+      "style": "Body Copy/14pt Regular",
+      "field": "lineHeight",
+      "raw": "100",
+      "confirmation": "percent",
+      "reason": "Figma lineHeight 100 = 100% = unitless 1.0"
+    },
+    {
+      "token": "--leading-tight",
+      "style": "Header/22pt Regular",
+      "field": "lineHeight",
+      "raw": "100",
+      "confirmation": "percent",
+      "reason": "Figma lineHeight 100 = 100% = unitless 1.0"
+    }
+  ]
+}

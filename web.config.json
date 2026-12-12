@@ -1,0 +1,1 @@
+{"schema_version":2,"title":"Airbnb","locale":"en","pages":[{"name":"Home","path":"/","entry":"my-website/pages/HomePage.tsx","title":"Home"},{"name":"Listing","path":"/listing","entry":"my-website/pages/ListingPage.tsx","title":"Listing Detail"}],"routes":["/","/listing"]}

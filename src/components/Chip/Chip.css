@@ -1,0 +1,127 @@
+/* Chip — semantic/layout tokens only. No primitive direct references (G1). */
+
+/* ═══════════════════════════════════════════
+   Chip (filter chip)
+   ═══════════════════════════════════════════ */
+
+.ds-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(var(--spacing) * 2.5) calc(var(--spacing) * 5);
+  height: calc(var(--spacing) * 10);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  font-family: var(--font-sans);
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  color: var(--color-text);
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+  transition: border-color var(--duration-fast) var(--ease-standard),
+              background-color var(--duration-fast) var(--ease-standard),
+              color var(--duration-fast) var(--ease-standard);
+}
+
+.ds-chip:hover {
+  border-color: var(--color-text);
+}
+
+.ds-chip:active {
+  background: var(--color-text);
+  color: var(--color-on-primary);
+  border-color: var(--color-text);
+}
+
+.ds-chip:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 2px;
+}
+
+/* ── Selected state ── */
+.ds-chip--selected {
+  background: var(--color-text);
+  color: var(--color-on-primary);
+  border-color: var(--color-text);
+}
+
+.ds-chip--selected:hover {
+  background: var(--color-text);
+  color: var(--color-on-primary);
+  border-color: var(--color-text);
+}
+
+/* ═══════════════════════════════════════════
+   MapChip (map price chip)
+   ═══════════════════════════════════════════ */
+
+.ds-map-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing);
+  padding: calc(var(--spacing) * 1.5) calc(var(--spacing) * 2);
+  height: calc(var(--spacing) * 7.25);
+  background: var(--color-surface);
+  border-radius: var(--radius-full);
+  font-family: var(--font-sans);
+  font-size: var(--text-type-body-copy-14pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-14pt-semibold);
+  color: var(--color-text);
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+  box-shadow: var(--shadow-elevation-02);
+  transition: background-color var(--duration-fast) var(--ease-standard),
+              color var(--duration-fast) var(--ease-standard);
+}
+
+.ds-map-chip:hover {
+  background: var(--color-surface-raised);
+}
+
+.ds-map-chip:active {
+  background: var(--color-text);
+  color: var(--color-on-primary);
+}
+
+.ds-map-chip:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 2px;
+}
+
+/* ── Selected state ── */
+.ds-map-chip--selected {
+  background: var(--color-text);
+  color: var(--color-on-primary);
+}
+
+.ds-map-chip--selected:hover {
+  background: var(--color-text);
+  color: var(--color-on-primary);
+}
+
+.ds-map-chip--selected .ds-map-chip__heart svg {
+  stroke: var(--color-on-primary);
+}
+
+.ds-map-chip__text {
+  line-height: var(--leading-normal);
+}
+
+.ds-map-chip__heart {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.ds-map-chip__heart svg {
+  width: calc(var(--spacing) * 4);
+  height: calc(var(--spacing) * 4);
+}

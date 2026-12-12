@@ -1,0 +1,46 @@
+.ds-typography-showcase {
+  margin: 0;
+  padding: calc(var(--spacing) * 6);
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+}
+
+.ds-typography-showcase__group {
+  margin-bottom: calc(var(--spacing) * 8);
+}
+
+.ds-typography-showcase__group-title {
+  margin: 0 0 calc(var(--spacing) * 4);
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--leading-normal);
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: var(--border-width-thin) solid var(--color-border);
+  padding-bottom: calc(var(--spacing) * 2);
+}
+
+.ds-typography-showcase__item {
+  padding: calc(var(--spacing) * 3) 0;
+  border-bottom: var(--border-width-thin) solid var(--color-border);
+}
+
+.ds-typography-showcase__item:last-child {
+  border-bottom: none;
+}
+
+.ds-typography-showcase__label {
+  display: block;
+  margin-bottom: var(--spacing);
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+  letter-spacing: 0.02em;
+}
+
+.ds-typography-showcase__text {
+  margin: 0;
+  word-break: break-word;
+}

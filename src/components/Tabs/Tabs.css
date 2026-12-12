@@ -1,0 +1,175 @@
+/* Tabs — semantic/layout tokens only. No primitive color literals (G1). */
+
+.ds-tabs {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-sans);
+  color: var(--color-text);
+}
+
+.ds-tabs--vertical { flex-direction: row; gap: calc(var(--spacing) * 4); }
+
+/* ── Tab list ── */
+
+.ds-tabs__list {
+  display: flex;
+  gap: calc(var(--spacing) * 1);
+  border-bottom: var(--border-width-thin) solid var(--color-neutral-02);
+}
+
+.ds-tabs--vertical .ds-tabs__list {
+  flex-direction: column;
+  border-bottom: 0;
+  border-right: var(--border-width-thin) solid var(--color-neutral-02);
+  flex: 0 0 auto;
+}
+
+/* ── Tab button ── */
+
+.ds-tabs__tab {
+  position: relative;
+  box-sizing: border-box;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--spacing) * 1.5);
+  padding: calc(var(--spacing) * 2) calc(var(--spacing) * 3);
+  border: 0;
+  background: transparent;
+  color: var(--color-text-secondary);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-1);
+  font-weight: var(--font-weight-medium);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color var(--duration-fast) var(--ease-standard);
+}
+
+.ds-tabs__tab:hover:not(:disabled) { color: var(--color-text); }
+
+.ds-tabs__tab:focus-visible {
+  outline: var(--border-width-thick) solid var(--color-text);
+  outline-offset: 2px;
+  border-radius: var(--radius-md);
+}
+
+.ds-tabs__tab:disabled {
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}
+
+/* ── Icon (above label) ── */
+
+.ds-tabs__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+}
+
+/* ── Selected tab (shared) — color only, same weight = no shift ── */
+
+.ds-tabs__tab[aria-selected="true"] { color: var(--color-text); }
+
+/* ── Line variant: short centered underline indicator ── */
+
+.ds-tabs--line .ds-tabs__tab::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+  width: calc(var(--spacing) * 7);
+  height: var(--border-width-thick);
+  border-radius: var(--border-width-thin);
+  background: transparent;
+  transition: background var(--duration-fast) var(--ease-standard);
+}
+
+/* Active indicator: dark bar */
+.ds-tabs--line .ds-tabs__tab[aria-selected="true"]::after {
+  background: var(--color-text);
+}
+
+/* Hover indicator: grey bar (inactive only) */
+.ds-tabs--line .ds-tabs__tab:hover:not(:disabled):not([aria-selected="true"])::after {
+  background: var(--color-border);
+}
+
+/* Vertical line variant: indicator on the right side */
+.ds-tabs--vertical.ds-tabs--line .ds-tabs__tab::after {
+  left: auto;
+  right: 0;
+  top: 50%;
+  bottom: auto;
+  transform: translateY(-50%);
+  width: var(--border-width-thick);
+  height: calc(var(--spacing) * 7);
+}
+
+/* ── Line variant focus: tight rounded outline ── */
+
+.ds-tabs--line .ds-tabs__tab:focus-visible {
+  padding: calc(var(--spacing) * 2) calc(var(--spacing) * 3);
+  border-radius: var(--radius-md);
+}
+
+/* ── Pill variant: white active pill on light track ── */
+
+.ds-tabs--pill .ds-tabs__list {
+  gap: 0;
+  border-bottom: 0;
+  background: var(--color-neutral-02);
+  border-radius: var(--radius-full);
+  padding: calc(var(--spacing) * 1);
+  width: fit-content;
+}
+
+.ds-tabs--vertical.ds-tabs--pill .ds-tabs__list {
+  border-right: 0;
+}
+
+.ds-tabs--pill .ds-tabs__tab {
+  border-radius: var(--radius-full);
+  padding: calc(var(--spacing) * 1.5) calc(var(--spacing) * 4);
+  transition: background var(--duration-fast) var(--ease-standard),
+              color var(--duration-fast) var(--ease-standard),
+              box-shadow var(--duration-fast) var(--ease-standard);
+}
+
+.ds-tabs--pill .ds-tabs__tab:hover:not(:disabled):not([aria-selected="true"]) {
+  background: var(--color-border);
+}
+
+.ds-tabs--pill .ds-tabs__tab[aria-selected="true"] {
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: var(--shadow-sm);
+}
+
+.ds-tabs--pill .ds-tabs__tab:focus-visible {
+  border-radius: var(--radius-full);
+  outline: var(--border-width-thick) solid var(--color-text);
+  outline-offset: -2px;
+}
+
+/* ── Panel ── */
+
+.ds-tabs__panel {
+  padding: calc(var(--spacing) * 4) 0;
+  font-size: var(--text-body-1);
+  line-height: var(--leading-normal);
+  color: var(--color-text-secondary);
+}
+
+.ds-tabs__panel:focus-visible {
+  outline: var(--border-width-thick) solid var(--color-text);
+  outline-offset: var(--border-width-thick);
+}
+
+/* ── Small size ── */
+
+.ds-tabs--sm .ds-tabs__tab {
+  padding: calc(var(--spacing) * 1.5) calc(var(--spacing) * 2.5);
+  font-size: var(--text-body-2);
+}

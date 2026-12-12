@@ -1,0 +1,2654 @@
+{
+  "schema": 1,
+  "level": "L2a",
+  "levelLabel": {
+    "ko": "학생 팔레트: 선언/승인 역할만 적용",
+    "en": "Student palette: only declared or approved roles are applied"
+  },
+  "notes": [
+    {
+      "ko": "샘플 색을 제거했습니다. 누락 역할은 학생 승인이 필요합니다.",
+      "en": "Sample colors were removed. Missing roles need your approval."
+    }
+  ],
+  "counts": {
+    "primitive": 23,
+    "layout": 89,
+    "semantic": 24
+  },
+  "bySource": {
+    "declared": 100,
+    "synthesized": 12,
+    "human": 24
+  },
+  "reviewThreshold": 0.6,
+  "review": [
+    {
+      "name": "overlay",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "name": "sm",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "name": "full",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "name": "thick",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "name": "sm",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "name": "md",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "name": "lg",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "name": "fast",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "name": "normal",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "name": "standard",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "name": "regular",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "name": "bold",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "name": "type-body-copy-16pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Body Copy/16pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Body Copy/16pt Semibold\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    },
+    {
+      "name": "type-body-copy-14pt-regular",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Body Copy/14pt Regular\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Body Copy/14pt Regular\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    },
+    {
+      "name": "type-body-copy-12pt-regular",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Body Copy/12pt Regular\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Body Copy/12pt Regular\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    },
+    {
+      "name": "type-mirco-text-10pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Mirco Text/10pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Mirco Text/10pt Semibold\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    },
+    {
+      "name": "type-body-copy-12pt-semibold-underlined",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Body Copy/12pt Semibold Underlined\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Body Copy/12pt Semibold Underlined\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    },
+    {
+      "name": "type-body-copy-12pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Body Copy/12pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Body Copy/12pt Semibold\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    },
+    {
+      "name": "type-body-copy-13pt-regular",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Body Copy/13pt Regular\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Body Copy/13pt Regular\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    },
+    {
+      "name": "type-body-copy-13pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Body Copy/13pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Body Copy/13pt Semibold\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    },
+    {
+      "name": "type-body-copy-14pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Body Copy/14pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Body Copy/14pt Semibold\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    },
+    {
+      "name": "type-body-copy-16pt-regular",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Body Copy/16pt Regular\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Body Copy/16pt Regular\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    },
+    {
+      "name": "type-body-copy-16pt-regular-underlined",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Body Copy/16pt Regular Underlined\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Body Copy/16pt Regular Underlined\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    },
+    {
+      "name": "type-body-copy-18pt-regular",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Body Copy/18pt Regular\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Body Copy/18pt Regular\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    },
+    {
+      "name": "type-body-copy-18pt-medium",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Body Copy/18pt Medium\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Body Copy/18pt Medium\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    },
+    {
+      "name": "type-body-copy-18pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Body Copy/18pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Body Copy/18pt Semibold\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    },
+    {
+      "name": "type-header-22pt-regular",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Header/22pt Regular\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Header/22pt Regular\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    },
+    {
+      "name": "type-header-22pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Header/22pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Header/22pt Semibold\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    }
+  ],
+  "studentPalette": true,
+  "missingRoles": [],
+  "figma": {
+    "fileKey": "QG0juLXifhxoAwyjRksjNZ",
+    "importedAt": "2026-12-09T19:07:21.468Z",
+    "variables": [
+      {
+        "figma": "Shade 02",
+        "tier": "primitive",
+        "token": "shade-02",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Neutral 07",
+        "tier": "primitive",
+        "token": "neutral-07",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Neutral 03",
+        "tier": "primitive",
+        "token": "neutral-03",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Neutral 04",
+        "tier": "primitive",
+        "token": "neutral-04",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Shade 01",
+        "tier": "primitive",
+        "token": "shade-01",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Red 01",
+        "tier": "primitive",
+        "token": "red-01",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Green 01",
+        "tier": "primitive",
+        "token": "green-01",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Orange 01",
+        "tier": "primitive",
+        "token": "orange-01",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Blue 01",
+        "tier": "primitive",
+        "token": "blue-01",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Rose 01",
+        "tier": "primitive",
+        "token": "rose-01",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Rose 02",
+        "tier": "primitive",
+        "token": "rose-02",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Neutral 06",
+        "tier": "primitive",
+        "token": "neutral-06",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Neutral 08",
+        "tier": "primitive",
+        "token": "neutral-08",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Discounts",
+        "tier": "primitive",
+        "token": "discounts",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Primary 02",
+        "tier": "primitive",
+        "token": "primary-02",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Shade 02 - 30%",
+        "tier": "primitive",
+        "token": "shade-02-30",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Accent 01",
+        "tier": "primitive",
+        "token": "accent-01",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Accent 02",
+        "tier": "primitive",
+        "token": "accent-02",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Error 02",
+        "tier": "primitive",
+        "token": "error-02",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Neutral 02",
+        "tier": "primitive",
+        "token": "neutral-02",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Shade 02 - 5%",
+        "tier": "primitive",
+        "token": "shade-02-5",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Link",
+        "tier": "primitive",
+        "token": "link",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Primary 01",
+        "tier": "primitive",
+        "token": "primary-01",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      }
+    ],
+    "families": [
+      "SF Pro"
+    ]
+  },
+  "tokens": [
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "shade-02",
+      "cssVar": "--color-shade-02",
+      "value": "#222222",
+      "hex": "#222222",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "neutral-07",
+      "cssVar": "--color-neutral-07",
+      "value": "#717171",
+      "hex": "#717171",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "neutral-03",
+      "cssVar": "--color-neutral-03",
+      "value": "#DDDDDD",
+      "hex": "#DDDDDD",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "neutral-04",
+      "cssVar": "--color-neutral-04",
+      "value": "#D3D3D3",
+      "hex": "#D3D3D3",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "shade-01",
+      "cssVar": "--color-shade-01",
+      "value": "#FFFFFF",
+      "hex": "#FFFFFF",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "red-01",
+      "cssVar": "--color-red-01",
+      "value": "#DC2626",
+      "hex": "#DC2626",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "green-01",
+      "cssVar": "--color-green-01",
+      "value": "#008A00",
+      "hex": "#008A00",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "orange-01",
+      "cssVar": "--color-orange-01",
+      "value": "#FF7A00",
+      "hex": "#FF7A00",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "blue-01",
+      "cssVar": "--color-blue-01",
+      "value": "#0066FF",
+      "hex": "#0066FF",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "rose-01",
+      "cssVar": "--color-rose-01",
+      "value": "#FF385C",
+      "hex": "#FF385C",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "rose-02",
+      "cssVar": "--color-rose-02",
+      "value": "#E00B41",
+      "hex": "#E00B41",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "neutral-06",
+      "cssVar": "--color-neutral-06",
+      "value": "#B0B0B0",
+      "hex": "#B0B0B0",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "neutral-08",
+      "cssVar": "--color-neutral-08",
+      "value": "#5E5E5E",
+      "hex": "#5E5E5E",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "discounts",
+      "cssVar": "--color-discounts",
+      "value": "#008A05",
+      "hex": "#008A05",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "primary-02",
+      "cssVar": "--color-primary-02",
+      "value": "#FF385C",
+      "hex": "#FF385C",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "shade-02-30",
+      "cssVar": "--color-shade-02-30",
+      "value": "#222222",
+      "hex": "#222222",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "accent-01",
+      "cssVar": "--color-accent-01",
+      "value": "#F6D7DF",
+      "hex": "#F6D7DF",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "accent-02",
+      "cssVar": "--color-accent-02",
+      "value": "#D03660",
+      "hex": "#D03660",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "error-02",
+      "cssVar": "--color-error-02",
+      "value": "#C13515",
+      "hex": "#C13515",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "neutral-02",
+      "cssVar": "--color-neutral-02",
+      "value": "#EBEBEB",
+      "hex": "#EBEBEB",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "shade-02-5",
+      "cssVar": "--color-shade-02-5",
+      "value": "#222222",
+      "hex": "#222222",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "link",
+      "cssVar": "--color-link",
+      "value": "#004CC4",
+      "hex": "#004CC4",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "primary-01",
+      "cssVar": "--color-primary-01",
+      "value": "#F6475F",
+      "hex": "#F6475F",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "RADIUS",
+      "name": "md",
+      "cssVar": "--radius-md",
+      "value": "8px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "RADIUS",
+      "name": "lg",
+      "cssVar": "--radius-lg",
+      "value": "12px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SPACING_UNIT",
+      "name": "base",
+      "cssVar": "--spacing",
+      "value": "4px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "BORDER_WIDTH",
+      "name": "thin",
+      "cssVar": "--border-width-thin",
+      "value": "1px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SHADOW",
+      "name": "elevation-03",
+      "cssVar": "--shadow-elevation-03",
+      "value": "0px 6px 16px 0px #0000001F",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SHADOW",
+      "name": "elevation-02",
+      "cssVar": "--shadow-elevation-02",
+      "value": "0px 1px 5px -363px #00000030",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "COLOR",
+      "name": "overlay",
+      "cssVar": "--color-overlay",
+      "value": "rgb(0 0 0 / 45%)",
+      "hex": null,
+      "ref": null,
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "RADIUS",
+      "name": "sm",
+      "cssVar": "--radius-sm",
+      "value": "4px",
+      "hex": null,
+      "ref": null,
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "RADIUS",
+      "name": "full",
+      "cssVar": "--radius-full",
+      "value": "9999px",
+      "hex": null,
+      "ref": null,
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "BORDER_WIDTH",
+      "name": "thick",
+      "cssVar": "--border-width-thick",
+      "value": "2px",
+      "hex": null,
+      "ref": null,
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SHADOW",
+      "name": "sm",
+      "cssVar": "--shadow-sm",
+      "value": "0 1px 2px rgba(0,0,0,.06)",
+      "hex": null,
+      "ref": null,
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SHADOW",
+      "name": "md",
+      "cssVar": "--shadow-md",
+      "value": "0 4px 12px rgba(0,0,0,.08)",
+      "hex": null,
+      "ref": null,
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SHADOW",
+      "name": "lg",
+      "cssVar": "--shadow-lg",
+      "value": "0 12px 32px rgba(0,0,0,.12)",
+      "hex": null,
+      "ref": null,
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "DURATION",
+      "name": "fast",
+      "cssVar": "--duration-fast",
+      "value": "150ms",
+      "hex": null,
+      "ref": null,
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "DURATION",
+      "name": "normal",
+      "cssVar": "--duration-normal",
+      "value": "250ms",
+      "hex": null,
+      "ref": null,
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "EASING",
+      "name": "standard",
+      "cssVar": "--ease-standard",
+      "value": "cubic-bezier(0.2, 0, 0, 1)",
+      "hex": null,
+      "ref": null,
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "sans",
+      "cssVar": "--font-sans",
+      "value": "\"SF Pro\", system-ui, -apple-system, 'Segoe UI', sans-serif",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 승인 글자 선택: Body Copy/14pt Regular / 대표 글꼴. 시스템 폴백 유지",
+        "en": "학생 승인 글자 선택: Body Copy/14pt Regular / 대표 글꼴. 시스템 폴백 유지",
+        "missing": true
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "body-2",
+      "cssVar": "--text-body-2",
+      "value": "12px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 승인 글자 선택: Body Copy/12pt Regular / 12pt → body-2 매핑",
+        "en": "학생 승인 글자 선택: Body Copy/12pt Regular / 12pt → body-2 매핑",
+        "missing": true
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "body-1",
+      "cssVar": "--text-body-1",
+      "value": "14px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 승인 글자 선택: Body Copy/14pt Regular / 14pt → body-1 매핑",
+        "en": "학생 승인 글자 선택: Body Copy/14pt Regular / 14pt → body-1 매핑",
+        "missing": true
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "title",
+      "cssVar": "--text-title",
+      "value": "22px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 승인 글자 선택: Header/22pt Regular / 22pt → title 매핑",
+        "en": "학생 승인 글자 선택: Header/22pt Regular / 22pt → title 매핑",
+        "missing": true
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "regular",
+      "cssVar": "--font-weight-regular",
+      "value": "400",
+      "hex": null,
+      "ref": null,
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "medium",
+      "cssVar": "--font-weight-medium",
+      "value": "590",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 승인 글자 선택: Header/22pt Semibold / Figma Semibold = 590. title에서 사용",
+        "en": "학생 승인 글자 선택: Header/22pt Semibold / Figma Semibold = 590. title에서 사용",
+        "missing": true
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "bold",
+      "cssVar": "--font-weight-bold",
+      "value": "700",
+      "hex": null,
+      "ref": null,
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": {
+        "ko": "기본 layout 보충",
+        "en": "Filled default layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "LINE_HEIGHT",
+      "name": "tight",
+      "cssVar": "--leading-tight",
+      "value": "1",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 승인 글자 선택: Header/22pt Regular / Figma lineHeight 100 = 100% = unitless 1.0",
+        "en": "Text style chosen in the student's approved plan: Header/22pt Regular / Figma lineHeight 100 = 100% = unitless 1.0"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "LINE_HEIGHT",
+      "name": "normal",
+      "cssVar": "--leading-normal",
+      "value": "1",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 승인 글자 선택: Body Copy/14pt Regular / Figma lineHeight 100 = 100% = unitless 1.0",
+        "en": "Text style chosen in the student's approved plan: Body Copy/14pt Regular / Figma lineHeight 100 = 100% = unitless 1.0"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-body-copy-16pt-semibold",
+      "cssVar": "--text-type-body-copy-16pt-semibold",
+      "value": "16px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/16pt Semibold\"",
+        "en": "Figma text style \"Body Copy/16pt Semibold\""
+      },
+      "typeScale": "body-copy-16pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-body-copy-16pt-semibold",
+      "cssVar": "--font-weight-type-body-copy-16pt-semibold",
+      "value": "590",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/16pt Semibold\"",
+        "en": "Figma text style \"Body Copy/16pt Semibold\""
+      },
+      "typeScale": "body-copy-16pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-body-copy-16pt-semibold",
+      "cssVar": "--font-type-body-copy-16pt-semibold",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/16pt Semibold\"",
+        "en": "Figma text style \"Body Copy/16pt Semibold\""
+      },
+      "typeScale": "body-copy-16pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-body-copy-16pt-semibold",
+      "cssVar": "--tracking-type-body-copy-16pt-semibold",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/16pt Semibold\"",
+        "en": "Figma text style \"Body Copy/16pt Semibold\""
+      },
+      "typeScale": "body-copy-16pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-body-copy-14pt-regular",
+      "cssVar": "--text-type-body-copy-14pt-regular",
+      "value": "14px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/14pt Regular\"",
+        "en": "Figma text style \"Body Copy/14pt Regular\""
+      },
+      "typeScale": "body-copy-14pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-body-copy-14pt-regular",
+      "cssVar": "--font-weight-type-body-copy-14pt-regular",
+      "value": "400",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/14pt Regular\"",
+        "en": "Figma text style \"Body Copy/14pt Regular\""
+      },
+      "typeScale": "body-copy-14pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-body-copy-14pt-regular",
+      "cssVar": "--font-type-body-copy-14pt-regular",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/14pt Regular\"",
+        "en": "Figma text style \"Body Copy/14pt Regular\""
+      },
+      "typeScale": "body-copy-14pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-body-copy-14pt-regular",
+      "cssVar": "--tracking-type-body-copy-14pt-regular",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/14pt Regular\"",
+        "en": "Figma text style \"Body Copy/14pt Regular\""
+      },
+      "typeScale": "body-copy-14pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-body-copy-12pt-regular",
+      "cssVar": "--text-type-body-copy-12pt-regular",
+      "value": "12px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/12pt Regular\"",
+        "en": "Figma text style \"Body Copy/12pt Regular\""
+      },
+      "typeScale": "body-copy-12pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-body-copy-12pt-regular",
+      "cssVar": "--font-weight-type-body-copy-12pt-regular",
+      "value": "400",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/12pt Regular\"",
+        "en": "Figma text style \"Body Copy/12pt Regular\""
+      },
+      "typeScale": "body-copy-12pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-body-copy-12pt-regular",
+      "cssVar": "--font-type-body-copy-12pt-regular",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/12pt Regular\"",
+        "en": "Figma text style \"Body Copy/12pt Regular\""
+      },
+      "typeScale": "body-copy-12pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-body-copy-12pt-regular",
+      "cssVar": "--tracking-type-body-copy-12pt-regular",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/12pt Regular\"",
+        "en": "Figma text style \"Body Copy/12pt Regular\""
+      },
+      "typeScale": "body-copy-12pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-mirco-text-10pt-semibold",
+      "cssVar": "--text-type-mirco-text-10pt-semibold",
+      "value": "10px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Mirco Text/10pt Semibold\"",
+        "en": "Figma text style \"Mirco Text/10pt Semibold\""
+      },
+      "typeScale": "mirco-text-10pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-mirco-text-10pt-semibold",
+      "cssVar": "--font-weight-type-mirco-text-10pt-semibold",
+      "value": "590",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Mirco Text/10pt Semibold\"",
+        "en": "Figma text style \"Mirco Text/10pt Semibold\""
+      },
+      "typeScale": "mirco-text-10pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-mirco-text-10pt-semibold",
+      "cssVar": "--font-type-mirco-text-10pt-semibold",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Mirco Text/10pt Semibold\"",
+        "en": "Figma text style \"Mirco Text/10pt Semibold\""
+      },
+      "typeScale": "mirco-text-10pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-mirco-text-10pt-semibold",
+      "cssVar": "--tracking-type-mirco-text-10pt-semibold",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Mirco Text/10pt Semibold\"",
+        "en": "Figma text style \"Mirco Text/10pt Semibold\""
+      },
+      "typeScale": "mirco-text-10pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-body-copy-12pt-semibold-underlined",
+      "cssVar": "--text-type-body-copy-12pt-semibold-underlined",
+      "value": "12px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/12pt Semibold Underlined\"",
+        "en": "Figma text style \"Body Copy/12pt Semibold Underlined\""
+      },
+      "typeScale": "body-copy-12pt-semibold-underlined"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-body-copy-12pt-semibold-underlined",
+      "cssVar": "--font-weight-type-body-copy-12pt-semibold-underlined",
+      "value": "590",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/12pt Semibold Underlined\"",
+        "en": "Figma text style \"Body Copy/12pt Semibold Underlined\""
+      },
+      "typeScale": "body-copy-12pt-semibold-underlined"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-body-copy-12pt-semibold-underlined",
+      "cssVar": "--font-type-body-copy-12pt-semibold-underlined",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/12pt Semibold Underlined\"",
+        "en": "Figma text style \"Body Copy/12pt Semibold Underlined\""
+      },
+      "typeScale": "body-copy-12pt-semibold-underlined"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-body-copy-12pt-semibold-underlined",
+      "cssVar": "--tracking-type-body-copy-12pt-semibold-underlined",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/12pt Semibold Underlined\"",
+        "en": "Figma text style \"Body Copy/12pt Semibold Underlined\""
+      },
+      "typeScale": "body-copy-12pt-semibold-underlined"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-body-copy-12pt-semibold",
+      "cssVar": "--text-type-body-copy-12pt-semibold",
+      "value": "12px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/12pt Semibold\"",
+        "en": "Figma text style \"Body Copy/12pt Semibold\""
+      },
+      "typeScale": "body-copy-12pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-body-copy-12pt-semibold",
+      "cssVar": "--font-weight-type-body-copy-12pt-semibold",
+      "value": "590",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/12pt Semibold\"",
+        "en": "Figma text style \"Body Copy/12pt Semibold\""
+      },
+      "typeScale": "body-copy-12pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-body-copy-12pt-semibold",
+      "cssVar": "--font-type-body-copy-12pt-semibold",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/12pt Semibold\"",
+        "en": "Figma text style \"Body Copy/12pt Semibold\""
+      },
+      "typeScale": "body-copy-12pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-body-copy-12pt-semibold",
+      "cssVar": "--tracking-type-body-copy-12pt-semibold",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/12pt Semibold\"",
+        "en": "Figma text style \"Body Copy/12pt Semibold\""
+      },
+      "typeScale": "body-copy-12pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-body-copy-13pt-regular",
+      "cssVar": "--text-type-body-copy-13pt-regular",
+      "value": "13px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/13pt Regular\"",
+        "en": "Figma text style \"Body Copy/13pt Regular\""
+      },
+      "typeScale": "body-copy-13pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-body-copy-13pt-regular",
+      "cssVar": "--font-weight-type-body-copy-13pt-regular",
+      "value": "400",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/13pt Regular\"",
+        "en": "Figma text style \"Body Copy/13pt Regular\""
+      },
+      "typeScale": "body-copy-13pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-body-copy-13pt-regular",
+      "cssVar": "--font-type-body-copy-13pt-regular",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/13pt Regular\"",
+        "en": "Figma text style \"Body Copy/13pt Regular\""
+      },
+      "typeScale": "body-copy-13pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-body-copy-13pt-regular",
+      "cssVar": "--tracking-type-body-copy-13pt-regular",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/13pt Regular\"",
+        "en": "Figma text style \"Body Copy/13pt Regular\""
+      },
+      "typeScale": "body-copy-13pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-body-copy-13pt-semibold",
+      "cssVar": "--text-type-body-copy-13pt-semibold",
+      "value": "13px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/13pt Semibold\"",
+        "en": "Figma text style \"Body Copy/13pt Semibold\""
+      },
+      "typeScale": "body-copy-13pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-body-copy-13pt-semibold",
+      "cssVar": "--font-weight-type-body-copy-13pt-semibold",
+      "value": "590",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/13pt Semibold\"",
+        "en": "Figma text style \"Body Copy/13pt Semibold\""
+      },
+      "typeScale": "body-copy-13pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-body-copy-13pt-semibold",
+      "cssVar": "--font-type-body-copy-13pt-semibold",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/13pt Semibold\"",
+        "en": "Figma text style \"Body Copy/13pt Semibold\""
+      },
+      "typeScale": "body-copy-13pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-body-copy-13pt-semibold",
+      "cssVar": "--tracking-type-body-copy-13pt-semibold",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/13pt Semibold\"",
+        "en": "Figma text style \"Body Copy/13pt Semibold\""
+      },
+      "typeScale": "body-copy-13pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-body-copy-14pt-semibold",
+      "cssVar": "--text-type-body-copy-14pt-semibold",
+      "value": "14px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/14pt Semibold\"",
+        "en": "Figma text style \"Body Copy/14pt Semibold\""
+      },
+      "typeScale": "body-copy-14pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-body-copy-14pt-semibold",
+      "cssVar": "--font-weight-type-body-copy-14pt-semibold",
+      "value": "590",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/14pt Semibold\"",
+        "en": "Figma text style \"Body Copy/14pt Semibold\""
+      },
+      "typeScale": "body-copy-14pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-body-copy-14pt-semibold",
+      "cssVar": "--font-type-body-copy-14pt-semibold",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/14pt Semibold\"",
+        "en": "Figma text style \"Body Copy/14pt Semibold\""
+      },
+      "typeScale": "body-copy-14pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-body-copy-14pt-semibold",
+      "cssVar": "--tracking-type-body-copy-14pt-semibold",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/14pt Semibold\"",
+        "en": "Figma text style \"Body Copy/14pt Semibold\""
+      },
+      "typeScale": "body-copy-14pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-body-copy-16pt-regular",
+      "cssVar": "--text-type-body-copy-16pt-regular",
+      "value": "16px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/16pt Regular\"",
+        "en": "Figma text style \"Body Copy/16pt Regular\""
+      },
+      "typeScale": "body-copy-16pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-body-copy-16pt-regular",
+      "cssVar": "--font-weight-type-body-copy-16pt-regular",
+      "value": "400",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/16pt Regular\"",
+        "en": "Figma text style \"Body Copy/16pt Regular\""
+      },
+      "typeScale": "body-copy-16pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-body-copy-16pt-regular",
+      "cssVar": "--font-type-body-copy-16pt-regular",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/16pt Regular\"",
+        "en": "Figma text style \"Body Copy/16pt Regular\""
+      },
+      "typeScale": "body-copy-16pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-body-copy-16pt-regular",
+      "cssVar": "--tracking-type-body-copy-16pt-regular",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/16pt Regular\"",
+        "en": "Figma text style \"Body Copy/16pt Regular\""
+      },
+      "typeScale": "body-copy-16pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-body-copy-16pt-regular-underlined",
+      "cssVar": "--text-type-body-copy-16pt-regular-underlined",
+      "value": "16px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/16pt Regular Underlined\"",
+        "en": "Figma text style \"Body Copy/16pt Regular Underlined\""
+      },
+      "typeScale": "body-copy-16pt-regular-underlined"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-body-copy-16pt-regular-underlined",
+      "cssVar": "--font-weight-type-body-copy-16pt-regular-underlined",
+      "value": "400",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/16pt Regular Underlined\"",
+        "en": "Figma text style \"Body Copy/16pt Regular Underlined\""
+      },
+      "typeScale": "body-copy-16pt-regular-underlined"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-body-copy-16pt-regular-underlined",
+      "cssVar": "--font-type-body-copy-16pt-regular-underlined",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/16pt Regular Underlined\"",
+        "en": "Figma text style \"Body Copy/16pt Regular Underlined\""
+      },
+      "typeScale": "body-copy-16pt-regular-underlined"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-body-copy-16pt-regular-underlined",
+      "cssVar": "--tracking-type-body-copy-16pt-regular-underlined",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/16pt Regular Underlined\"",
+        "en": "Figma text style \"Body Copy/16pt Regular Underlined\""
+      },
+      "typeScale": "body-copy-16pt-regular-underlined"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-body-copy-18pt-regular",
+      "cssVar": "--text-type-body-copy-18pt-regular",
+      "value": "18px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/18pt Regular\"",
+        "en": "Figma text style \"Body Copy/18pt Regular\""
+      },
+      "typeScale": "body-copy-18pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-body-copy-18pt-regular",
+      "cssVar": "--font-weight-type-body-copy-18pt-regular",
+      "value": "400",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/18pt Regular\"",
+        "en": "Figma text style \"Body Copy/18pt Regular\""
+      },
+      "typeScale": "body-copy-18pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-body-copy-18pt-regular",
+      "cssVar": "--font-type-body-copy-18pt-regular",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/18pt Regular\"",
+        "en": "Figma text style \"Body Copy/18pt Regular\""
+      },
+      "typeScale": "body-copy-18pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-body-copy-18pt-regular",
+      "cssVar": "--tracking-type-body-copy-18pt-regular",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/18pt Regular\"",
+        "en": "Figma text style \"Body Copy/18pt Regular\""
+      },
+      "typeScale": "body-copy-18pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-body-copy-18pt-medium",
+      "cssVar": "--text-type-body-copy-18pt-medium",
+      "value": "18px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/18pt Medium\"",
+        "en": "Figma text style \"Body Copy/18pt Medium\""
+      },
+      "typeScale": "body-copy-18pt-medium"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-body-copy-18pt-medium",
+      "cssVar": "--font-weight-type-body-copy-18pt-medium",
+      "value": "510",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/18pt Medium\"",
+        "en": "Figma text style \"Body Copy/18pt Medium\""
+      },
+      "typeScale": "body-copy-18pt-medium"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-body-copy-18pt-medium",
+      "cssVar": "--font-type-body-copy-18pt-medium",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/18pt Medium\"",
+        "en": "Figma text style \"Body Copy/18pt Medium\""
+      },
+      "typeScale": "body-copy-18pt-medium"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-body-copy-18pt-medium",
+      "cssVar": "--tracking-type-body-copy-18pt-medium",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/18pt Medium\"",
+        "en": "Figma text style \"Body Copy/18pt Medium\""
+      },
+      "typeScale": "body-copy-18pt-medium"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-body-copy-18pt-semibold",
+      "cssVar": "--text-type-body-copy-18pt-semibold",
+      "value": "18px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/18pt Semibold\"",
+        "en": "Figma text style \"Body Copy/18pt Semibold\""
+      },
+      "typeScale": "body-copy-18pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-body-copy-18pt-semibold",
+      "cssVar": "--font-weight-type-body-copy-18pt-semibold",
+      "value": "590",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/18pt Semibold\"",
+        "en": "Figma text style \"Body Copy/18pt Semibold\""
+      },
+      "typeScale": "body-copy-18pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-body-copy-18pt-semibold",
+      "cssVar": "--font-type-body-copy-18pt-semibold",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/18pt Semibold\"",
+        "en": "Figma text style \"Body Copy/18pt Semibold\""
+      },
+      "typeScale": "body-copy-18pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-body-copy-18pt-semibold",
+      "cssVar": "--tracking-type-body-copy-18pt-semibold",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/18pt Semibold\"",
+        "en": "Figma text style \"Body Copy/18pt Semibold\""
+      },
+      "typeScale": "body-copy-18pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-header-22pt-regular",
+      "cssVar": "--text-type-header-22pt-regular",
+      "value": "22px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Header/22pt Regular\"",
+        "en": "Figma text style \"Header/22pt Regular\""
+      },
+      "typeScale": "header-22pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-header-22pt-regular",
+      "cssVar": "--font-weight-type-header-22pt-regular",
+      "value": "400",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Header/22pt Regular\"",
+        "en": "Figma text style \"Header/22pt Regular\""
+      },
+      "typeScale": "header-22pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-header-22pt-regular",
+      "cssVar": "--font-type-header-22pt-regular",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Header/22pt Regular\"",
+        "en": "Figma text style \"Header/22pt Regular\""
+      },
+      "typeScale": "header-22pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-header-22pt-regular",
+      "cssVar": "--tracking-type-header-22pt-regular",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Header/22pt Regular\"",
+        "en": "Figma text style \"Header/22pt Regular\""
+      },
+      "typeScale": "header-22pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-header-22pt-semibold",
+      "cssVar": "--text-type-header-22pt-semibold",
+      "value": "22px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Header/22pt Semibold\"",
+        "en": "Figma text style \"Header/22pt Semibold\""
+      },
+      "typeScale": "header-22pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-header-22pt-semibold",
+      "cssVar": "--font-weight-type-header-22pt-semibold",
+      "value": "590",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Header/22pt Semibold\"",
+        "en": "Figma text style \"Header/22pt Semibold\""
+      },
+      "typeScale": "header-22pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-header-22pt-semibold",
+      "cssVar": "--font-type-header-22pt-semibold",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Header/22pt Semibold\"",
+        "en": "Figma text style \"Header/22pt Semibold\""
+      },
+      "typeScale": "header-22pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-header-22pt-semibold",
+      "cssVar": "--tracking-type-header-22pt-semibold",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Header/22pt Semibold\"",
+        "en": "Figma text style \"Header/22pt Semibold\""
+      },
+      "typeScale": "header-22pt-semibold"
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "bg",
+      "cssVar": "--color-bg",
+      "value": "var(--color-shade-01)",
+      "hex": "#FFFFFF",
+      "ref": "shade-01",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "surface",
+      "cssVar": "--color-surface",
+      "value": "var(--color-shade-01)",
+      "hex": "#FFFFFF",
+      "ref": "shade-01",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "surface-raised",
+      "cssVar": "--color-surface-raised",
+      "value": "var(--color-neutral-03)",
+      "hex": "#DDDDDD",
+      "ref": "neutral-03",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "border",
+      "cssVar": "--color-border",
+      "value": "var(--color-neutral-04)",
+      "hex": "#D3D3D3",
+      "ref": "neutral-04",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "border-strong",
+      "cssVar": "--color-border-strong",
+      "value": "var(--color-neutral-07)",
+      "hex": "#717171",
+      "ref": "neutral-07",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "text",
+      "cssVar": "--color-text",
+      "value": "var(--color-shade-02)",
+      "hex": "#222222",
+      "ref": "shade-02",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "text-secondary",
+      "cssVar": "--color-text-secondary",
+      "value": "var(--color-neutral-07)",
+      "hex": "#717171",
+      "ref": "neutral-07",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "text-disabled",
+      "cssVar": "--color-text-disabled",
+      "value": "var(--color-neutral-04)",
+      "hex": "#D3D3D3",
+      "ref": "neutral-04",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "primary",
+      "cssVar": "--color-primary",
+      "value": "var(--color-rose-01)",
+      "hex": "#FF385C",
+      "ref": "rose-01",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "primary-hover",
+      "cssVar": "--color-primary-hover",
+      "value": "var(--color-rose-02)",
+      "hex": "#E00B41",
+      "ref": "rose-02",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "primary-active",
+      "cssVar": "--color-primary-active",
+      "value": "var(--color-shade-02)",
+      "hex": "#222222",
+      "ref": "shade-02",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "on-primary",
+      "cssVar": "--color-on-primary",
+      "value": "var(--color-shade-01)",
+      "hex": "#FFFFFF",
+      "ref": "shade-01",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "danger",
+      "cssVar": "--color-danger",
+      "value": "var(--color-red-01)",
+      "hex": "#DC2626",
+      "ref": "red-01",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "success",
+      "cssVar": "--color-success",
+      "value": "var(--color-green-01)",
+      "hex": "#008A00",
+      "ref": "green-01",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "warning",
+      "cssVar": "--color-warning",
+      "value": "var(--color-orange-01)",
+      "hex": "#FF7A00",
+      "ref": "orange-01",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "info",
+      "cssVar": "--color-info",
+      "value": "var(--color-blue-01)",
+      "hex": "#0066FF",
+      "ref": "blue-01",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "image-placeholder",
+      "cssVar": "--color-image-placeholder",
+      "value": "var(--color-neutral-06)",
+      "hex": "#B0B0B0",
+      "ref": "neutral-06",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "text-tertiary",
+      "cssVar": "--color-text-tertiary",
+      "value": "var(--color-neutral-08)",
+      "hex": "#5E5E5E",
+      "ref": "neutral-08",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "accent",
+      "cssVar": "--color-accent",
+      "value": "var(--color-accent-02)",
+      "hex": "#D03660",
+      "ref": "accent-02",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "accent-subtle",
+      "cssVar": "--color-accent-subtle",
+      "value": "var(--color-accent-01)",
+      "hex": "#F6D7DF",
+      "ref": "accent-01",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "text-error",
+      "cssVar": "--color-text-error",
+      "value": "var(--color-error-02)",
+      "hex": "#C13515",
+      "ref": "error-02",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "text-link",
+      "cssVar": "--color-text-link",
+      "value": "var(--color-link)",
+      "hex": "#004CC4",
+      "ref": "link",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "surface-disabled",
+      "cssVar": "--color-surface-disabled",
+      "value": "var(--color-neutral-03)",
+      "hex": "#DDDDDD",
+      "ref": "neutral-03",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "chip-accent",
+      "cssVar": "--color-chip-accent",
+      "value": "var(--color-primary-01)",
+      "hex": "#F6475F",
+      "ref": "primary-01",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    }
+  ]
+}

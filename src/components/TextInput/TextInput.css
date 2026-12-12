@@ -1,0 +1,142 @@
+/* TextInput — semantic/layout tokens only. No primitive color literals (G1). */
+
+.ds-textinput {
+  display: inline-flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 1.5);
+  font-family: var(--font-sans);
+  color: var(--color-text);
+}
+
+/* ── Label ── */
+
+.ds-textinput__label {
+  font-size: var(--text-body-1);
+  font-weight: var(--font-weight-semibold, var(--font-weight-medium));
+  color: var(--color-text);
+  line-height: var(--leading-normal);
+}
+
+/* ── Input wrapper (holds icon + field) ── */
+
+.ds-textinput__wrapper {
+  display: flex;
+  align-items: center;
+  border: var(--border-width-thin) solid var(--color-neutral-06);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  transition: border-color var(--duration-fast) var(--ease-standard);
+}
+
+.ds-textinput__wrapper:hover:not(:focus-within) {
+  border-color: var(--color-text);
+}
+
+.ds-textinput__wrapper:focus-within {
+  outline: var(--border-width-thick) solid var(--color-text);
+  outline-offset: 2px;
+  border-color: var(--color-text);
+}
+
+/* ── Icon slot ── */
+
+.ds-textinput__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  padding-left: calc(var(--spacing) * 3);
+  color: var(--color-text-secondary);
+}
+
+/* ── Field ── */
+
+.ds-textinput__field {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-1);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--leading-normal);
+  outline: none;
+}
+
+.ds-textinput__field::placeholder {
+  color: var(--color-text-secondary);
+}
+
+/* ── Sizes ── */
+
+.ds-textinput--sm .ds-textinput__field {
+  padding: calc(var(--spacing) * 1.5) calc(var(--spacing) * 3);
+  min-height: calc(var(--spacing) * 7);
+}
+
+.ds-textinput--md .ds-textinput__field {
+  padding: calc(var(--spacing) * 2) calc(var(--spacing) * 3);
+  min-height: calc(var(--spacing) * 8);
+}
+
+.ds-textinput--lg .ds-textinput__field {
+  padding: calc(var(--spacing) * 2.5) calc(var(--spacing) * 3);
+  min-height: calc(var(--spacing) * 10);
+}
+
+.ds-textinput--sm .ds-textinput__icon,
+.ds-textinput--md .ds-textinput__icon,
+.ds-textinput--lg .ds-textinput__icon {
+  padding-right: 0;
+}
+
+.ds-textinput__field:first-child {
+  padding-left: calc(var(--spacing) * 3);
+}
+
+.ds-textinput__field:not(:first-child) {
+  padding-left: calc(var(--spacing) * 2);
+}
+
+/* ── Invalid / Error ── */
+
+.ds-textinput--invalid .ds-textinput__wrapper {
+  border-color: var(--color-error-02);
+}
+
+.ds-textinput--invalid .ds-textinput__wrapper:hover:not(:focus-within) {
+  border-color: var(--color-error-02);
+}
+
+.ds-textinput--invalid .ds-textinput__wrapper:focus-within {
+  outline-color: var(--color-error-02);
+  border-color: var(--color-error-02);
+}
+
+/* ── Helper text ── */
+
+.ds-textinput__help {
+  font-size: var(--text-type-body-copy-12pt-regular);
+  color: var(--color-text-secondary);
+  line-height: var(--leading-normal);
+}
+
+.ds-textinput--invalid .ds-textinput__help {
+  color: var(--color-error-02);
+}
+
+/* ── Disabled ── */
+
+.ds-textinput__field:disabled {
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}
+
+.ds-textinput__field:disabled ~ .ds-textinput__icon {
+  color: var(--color-text-disabled);
+}
+
+.ds-textinput--invalid .ds-textinput__field:disabled {
+  color: var(--color-text-disabled);
+}

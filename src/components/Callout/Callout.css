@@ -1,0 +1,119 @@
+/* Callout — semantic/layout tokens only. No primitive direct references (G1). */
+
+/* ── Base ── */
+.ds-callout {
+  display: flex;
+  align-items: flex-start;
+  padding: calc(var(--spacing) * 6);
+  background: var(--color-surface);
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: var(--radius-lg);
+  font-family: var(--font-sans);
+  color: var(--color-text);
+}
+
+/* ── Property Highlight variant ── */
+.ds-callout--propertyHighlight {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(var(--spacing) * 4);
+  padding: calc(var(--spacing) * 5) calc(var(--spacing) * 6);
+  max-width: calc(var(--spacing) * 95);
+}
+
+.ds-callout--propertyHighlight .ds-callout__text {
+  flex: 1;
+  font-size: var(--text-type-body-copy-16pt-regular);
+  line-height: var(--leading-normal);
+}
+
+.ds-callout--propertyHighlight .ds-callout__text strong,
+.ds-callout--propertyHighlight .ds-callout__text b {
+  font-weight: var(--font-weight-type-body-copy-16pt-semibold);
+}
+
+/* ── Cancelation variant ── */
+.ds-callout--cancelation {
+  flex-direction: column;
+  gap: calc(var(--spacing) * 6);
+}
+
+.ds-callout__title {
+  font-size: var(--text-type-body-copy-18pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-18pt-semibold);
+  color: var(--color-text);
+  margin: 0;
+  line-height: var(--leading-normal);
+  width: 100%;
+}
+
+.ds-callout__body {
+  display: flex;
+  gap: calc(var(--spacing) * 4);
+  align-items: flex-start;
+  width: 100%;
+}
+
+.ds-callout__thumbnail {
+  width: calc(var(--spacing) * 20);
+  height: calc(var(--spacing) * 20);
+  background-color: var(--color-surface-raised);
+  border-radius: var(--radius-lg);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.ds-callout__thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ds-callout__content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 2);
+  min-width: 0;
+}
+
+.ds-callout__status {
+  font-size: var(--text-type-body-copy-12pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-12pt-semibold);
+  color: var(--color-text-error);
+  margin: 0;
+  line-height: var(--leading-normal);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.ds-callout__text {
+  font-size: var(--text-type-body-copy-16pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-16pt-semibold);
+  color: var(--color-text);
+  line-height: var(--leading-normal);
+}
+
+.ds-callout__meta {
+  font-size: var(--text-type-body-copy-12pt-regular);
+  font-weight: var(--font-weight-type-body-copy-12pt-regular);
+  color: var(--color-text-tertiary);
+  margin: 0;
+  line-height: var(--leading-normal);
+}
+
+/* ── Callout Icon ── */
+.ds-callout-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(var(--spacing) * 8);
+  height: calc(var(--spacing) * 8);
+  flex-shrink: 0;
+}
+
+.ds-callout-icon svg {
+  width: calc(var(--spacing) * 8);
+  height: calc(var(--spacing) * 8);
+}

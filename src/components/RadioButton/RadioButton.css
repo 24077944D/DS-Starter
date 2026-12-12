@@ -1,0 +1,182 @@
+/* RadioButton — semantic/layout tokens only. No primitive color literals (G1). */
+
+.ds-radiobutton {
+  font-family: var(--font-sans);
+  color: var(--color-text);
+}
+
+/* ── Sizes ── */
+
+.ds-radiobutton--l {
+  font-size: var(--text-type-body-copy-16pt-regular);
+}
+
+.ds-radiobutton--s {
+  font-size: var(--text-type-body-copy-14pt-regular);
+}
+
+/* ── Group ── */
+
+.ds-radiobutton--group {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.ds-radiobutton__legend {
+  padding: 0;
+  margin-bottom: calc(var(--spacing) * 2);
+  color: var(--color-text-secondary);
+}
+
+.ds-radiobutton__options {
+  display: flex;
+  gap: calc(var(--spacing) * 4);
+}
+
+.ds-radiobutton--vertical .ds-radiobutton__options {
+  flex-direction: column;
+  gap: calc(var(--spacing) * 3);
+}
+
+/* ── Option row ── */
+
+.ds-radiobutton:not(.ds-radiobutton--group),
+.ds-radiobutton__option {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* ── Hidden native input (accessible) ── */
+
+.ds-radiobutton__input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ── Label ── */
+
+.ds-radiobutton__label {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 2);
+  cursor: pointer;
+  line-height: var(--leading-normal);
+}
+
+/* ── Text wrapper ── */
+
+.ds-radiobutton__text {
+  display: inline-flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 0.5);
+}
+
+.ds-radiobutton__title {
+  line-height: var(--leading-normal);
+}
+
+.ds-radiobutton__desc {
+  font-size: var(--text-body-2);
+  color: var(--color-text-secondary);
+  line-height: var(--leading-normal);
+}
+
+/* ── Indicator (outer circle) ── */
+
+.ds-radiobutton__indicator {
+  display: block;
+  flex: none;
+  position: relative;
+  border-radius: var(--radius-full);
+  border: var(--border-width-thin) solid var(--color-border);
+  background: var(--color-surface);
+  box-sizing: border-box;
+  transition: border-color var(--duration-fast) var(--ease-standard),
+              background var(--duration-fast) var(--ease-standard);
+}
+
+.ds-radiobutton--l .ds-radiobutton__indicator {
+  width: calc(var(--spacing) * 8);
+  height: calc(var(--spacing) * 8);
+}
+
+.ds-radiobutton--s .ds-radiobutton__indicator {
+  width: calc(var(--spacing) * 6);
+  height: calc(var(--spacing) * 6);
+}
+
+/* ── Inner dot (white, ~8px, centered when selected) ── */
+
+.ds-radiobutton__indicator::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: none;
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+  width: calc(var(--spacing) * 2);
+  height: calc(var(--spacing) * 2);
+}
+
+/* ── Checked: solid dark circle with white center dot ── */
+
+.ds-radiobutton__input:checked + .ds-radiobutton__label .ds-radiobutton__indicator {
+  border-color: var(--color-text);
+  background: var(--color-text);
+}
+
+.ds-radiobutton__input:checked + .ds-radiobutton__label .ds-radiobutton__indicator::after {
+  display: block;
+}
+
+/* ── Focus: double-ring outline (both states) ── */
+
+.ds-radiobutton__input:focus-visible + .ds-radiobutton__label .ds-radiobutton__indicator {
+  outline: var(--border-width-thick) solid var(--color-text);
+  outline-offset: var(--border-width-thick);
+}
+
+/* ── Hover: dark border (unselected only) ── */
+
+.ds-radiobutton__input:not(:checked):not(:disabled):hover + .ds-radiobutton__label .ds-radiobutton__indicator,
+.ds-radiobutton__input:not(:checked):not(:disabled) + .ds-radiobutton__label:hover .ds-radiobutton__indicator {
+  border-color: var(--color-text);
+}
+
+/* ── Disabled ── */
+
+.ds-radiobutton__input:disabled + .ds-radiobutton__label {
+  cursor: not-allowed;
+  color: var(--color-text-disabled);
+}
+
+.ds-radiobutton__input:disabled + .ds-radiobutton__label .ds-radiobutton__indicator {
+  border-color: var(--color-border);
+  background: var(--color-surface);
+}
+
+.ds-radiobutton__input:disabled + .ds-radiobutton__label .ds-radiobutton__indicator::after {
+  display: none;
+}
+
+/* ── Checked + Disabled ── */
+
+.ds-radiobutton__input:checked:disabled + .ds-radiobutton__label .ds-radiobutton__indicator {
+  background: var(--color-text-disabled);
+  border-color: var(--color-text-disabled);
+}
+
+.ds-radiobutton__input:checked:disabled + .ds-radiobutton__label .ds-radiobutton__indicator::after {
+  display: block;
+}
